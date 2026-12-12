@@ -18,6 +18,7 @@ Her hafta farklı bir araştırma sorusuna kamuya açık veriler ve Python kulla
 | 01 | [Türkiye'de Nominal ve Reel Konut Fiyatları](./01-Konut-Fiyatlari-Analizi) | ✅ Tamamlandı |
 | 02 | [Türkiye'de Asgari Ücret ve Satın Alma Gücü](./02-Asgari-Ucret-Alim-Gucu) | ✅ Tamamlandı |
 | 03 | [Türkiye'de Enflasyonun Bileşenleri](./03-Enflasyonun-Bilesenleri) | ✅ Tamamlandı |
+| 04 | [Faiz Oranları ve Konut Satışları](./04-Faiz-ve-Konut-Satislari) | ✅ Tamamlandı |
 
 ## 🛠️ Kullanılan Teknolojiler
 
