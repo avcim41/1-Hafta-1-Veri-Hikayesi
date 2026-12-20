@@ -19,6 +19,7 @@ Her hafta farklı bir araştırma sorusuna kamuya açık veriler ve Python kulla
 | 02 | [Türkiye'de Asgari Ücret ve Satın Alma Gücü](./02-Asgari-Ucret-Alim-Gucu) | ✅ Tamamlandı |
 | 03 | [Türkiye'de Enflasyonun Bileşenleri](./03-Enflasyonun-Bilesenleri) | ✅ Tamamlandı |
 | 04 | [Faiz Oranları ve Konut Satışları](./04-Faiz-ve-Konut-Satislari) | ✅ Tamamlandı |
+| 05 | [Türkiye'nin Bölgesel Ekonomik Kümeleme Analizi](./05-Bolgesel-Ekonomik-Kumeleme/) | ✅ Tamamlandı |
 
 ## 🛠️ Kullanılan Teknolojiler
 
