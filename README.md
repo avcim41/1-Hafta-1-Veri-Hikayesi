@@ -20,6 +20,7 @@ Her hafta farklı bir araştırma sorusuna kamuya açık veriler ve Python kulla
 | 03 | [Türkiye'de Enflasyonun Bileşenleri](./03-Enflasyonun-Bilesenleri) | ✅ Tamamlandı |
 | 04 | [Faiz Oranları ve Konut Satışları](./04-Faiz-ve-Konut-Satislari) | ✅ Tamamlandı |
 | 05 | [Türkiye'nin Bölgesel Ekonomik Kümeleme Analizi](./05-Bolgesel-Ekonomik-Kumeleme/) | ✅ Tamamlandı |
+| 06 | [Türkiye'de Konuta Erişilebilirlik Analizi](./06-Konuta-Erisilebilirlik-Analizi/) | ✅ Tamamlandı |
 
 ## 🛠️ Kullanılan Teknolojiler
 
